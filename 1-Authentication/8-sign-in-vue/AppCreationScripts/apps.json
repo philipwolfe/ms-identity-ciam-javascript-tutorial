@@ -1,0 +1,9 @@
+{
+    "apps": [
+        {
+            "appName": "msal-vue-spa",
+            "appId": "Enter_the_Application_Id_Here",
+            "tenantSubdomain": "Enter_the_Tenant_Subdomain_Here"
+        }
+    ]
+}
